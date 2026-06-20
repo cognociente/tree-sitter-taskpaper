@@ -1,0 +1,16 @@
+{
+  "name": "tree-sitter-taskpaper",
+  "version": "0.1.0",
+  "description": "Minimal TaskPaper grammar for tree-sitter (highlighting only).",
+  "main": "bindings/node",
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.22.0"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.taskpaper",
+      "file-types": ["taskpaper"]
+    }
+  ]
+}
