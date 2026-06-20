@@ -2,7 +2,7 @@
 
 A minimal [tree-sitter](https://tree-sitter.github.io/) grammar for the
 [TaskPaper](https://www.taskpaper.com/) outline format, used by the
-[`zed-taskpaper`](https://github.com/youruser/zed-taskpaper) Zed extension to
+[`zed-taskpaper`](https://github.com/cognociente/zed-taskpaper) Zed extension to
 register the TaskPaper language.
 
 This grammar is intentionally a **stub**: it parses a document as a flat
